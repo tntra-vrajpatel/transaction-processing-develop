@@ -1,0 +1,7 @@
+how can i create rest api which contains CRUD operations 
+in spring application 
+
+explain every concept in detail from scratch 
+dont go for coding 
+
+just explain the flow of making 
